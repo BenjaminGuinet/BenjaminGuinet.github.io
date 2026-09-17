@@ -140,6 +140,17 @@
  ],
   "conferences": [
       {
+      "institution": "Cost Action Workshop",
+      "location": "Krakow, Poland",
+      "url": "https://icp2026.palaeogenomics.org/wp-content/uploads/sites/97/2026/06/ICP_Program2.pdf",
+      "area": "",
+      "studyType": "European network for animal evolutionary immunology: interlinking laboratory and wildlife infection biology (EVIM-NET)",
+      "date": "2026",
+      "score": null,
+      "honors": [],
+      "courses": "From Evolutionary Signal to Functional Prediction"
+    },
+      {
       "institution": "Talk",
       "location": "Stockholm, Sweden",
       "url": "https://icp2026.palaeogenomics.org/wp-content/uploads/sites/97/2026/06/ICP_Program2.pdf",
