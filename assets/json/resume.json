@@ -30,7 +30,25 @@
       "endDate": "2025-09-01",
       "summary": "This project involves analyzing ancient DNA from megafauna, spanning over a million years, to explore the evolutionary interactions between these species and their pathogens or commensals.",
       "highlights": ["Ancient DNA", "Paleovirology", "Metagenomics"]
-    }
+    },
+  {
+    "name": "Helmholtz Institute for One Health",
+    "position": "Postdoctoral researcher — Alfried Krupp Junior Fellow",
+    "url": "https://www.helmholtz-hioh.de/en/research/people/person/dr-benjamin-guinet/",
+    "startDate": "2025-10",
+    "endDate": "2026-08",
+    "summary": "Supported by an Alfried Krupp Junior Fellowship from the Alfried Krupp Wissenschaftskolleg Greifswald, this project investigates the evolution of the measles virus from the pre-vaccination era to its modern diversity, combining historical viral genomes with molecular evolutionary analyses.",
+    "highlights": ["Paleovirology", "Measles evolution", "Molecular evolution"]
+  },
+  {
+    "name": "Rega Institute for Medical Research, KU Leuven",
+    "position": "Postdoctoral researcher — Marie Skłodowska-Curie Fellow",
+    "url": "https://www.kuleuven.be/wieiswie/nl/person/00184992",
+    "startDate": "2026",
+    "endDate": "",
+    "summary": "Funded by a Marie Skłodowska-Curie Actions Postdoctoral Fellowship, this project investigates how vaccination shaped the evolution and genetic diversity of the rinderpest virus before its eradication, within Philippe Lemey's Evolutionary and Computational Virology group and in close collaboration with the Helmholtz Institute for One Health.",
+    "highlights": ["Viral evolution", "Phylodynamics", "Vaccination and eradication"]
+  }
   ],
   "volunteer": [
     {
