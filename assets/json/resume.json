@@ -1,7 +1,7 @@
 {
   "basics": {
     "name": "Benjamin Guinet",
-    "label": "Evolutionary Biologist", 
+    "label": "Evolutionary Biologist",
     "image": "",
     "email": "benjamin.guinet95@gmail.com",
     "url": "https://palaeogenetics.com/benjamin-guinet/",
@@ -15,7 +15,7 @@
     },
     "profiles": [
       {
-        "network": "BlueSky",
+        "network": "Bluesky",
         "username": "benjaminguinet.bsky.social",
         "url": "https://bsky.app/profile/benjaminguinet.bsky.social"
       }
@@ -23,53 +23,75 @@
   },
   "work": [
     {
+      "name": "Rega Institute for Medical Research, KU Leuven",
+      "position": "Postdoctoral researcher — Marie Skłodowska-Curie Fellow",
+      "url": "https://www.kuleuven.be/wieiswie/nl/person/00184992",
+      "startDate": "2026",
+      "endDate": "",
+      "summary": "Funded by a Marie Skłodowska-Curie Actions Postdoctoral Fellowship, this project investigates how vaccination shaped the evolution and genetic diversity of the rinderpest virus before its eradication, within Philippe Lemey's Evolutionary and Computational Virology group and in close collaboration with the Helmholtz Institute for One Health.",
+      "highlights": [
+        "Viral evolution",
+        "Phylodynamics",
+        "Vaccination and eradication"
+      ]
+    },
+    {
+      "name": "Helmholtz Institute for One Health",
+      "position": "Postdoctoral researcher — Alfried Krupp Junior Fellow",
+      "url": "https://www.helmholtz-hioh.de/en/research/people/person/dr-benjamin-guinet/",
+      "startDate": "2025-10",
+      "endDate": "2026-08",
+      "summary": "Supported by an Alfried Krupp Junior Fellowship from the Alfried Krupp Wissenschaftskolleg Greifswald, this project investigates the evolution of the measles virus from the pre-vaccination era to its modern diversity, combining historical viral genomes with molecular evolutionary analyses.",
+      "highlights": [
+        "Paleovirology",
+        "Measles evolution",
+        "Molecular evolution"
+      ]
+    },
+    {
       "name": "Centre for Palaeogenetics",
       "position": "Postdoctoral researcher",
       "url": "https://palaeogenetics.com/benjamin-guinet/",
       "startDate": "2023-08-01",
       "endDate": "2025-09-01",
       "summary": "This project involves analyzing ancient DNA from megafauna, spanning over a million years, to explore the evolutionary interactions between these species and their pathogens or commensals.",
-      "highlights": ["Ancient DNA", "Paleovirology", "Metagenomics"]
-    },
-  {
-    "name": "Helmholtz Institute for One Health",
-    "position": "Postdoctoral researcher — Alfried Krupp Junior Fellow",
-    "url": "https://www.helmholtz-hioh.de/en/research/people/person/dr-benjamin-guinet/",
-    "startDate": "2025-10",
-    "endDate": "2026-08",
-    "summary": "Supported by an Alfried Krupp Junior Fellowship from the Alfried Krupp Wissenschaftskolleg Greifswald, this project investigates the evolution of the measles virus from the pre-vaccination era to its modern diversity, combining historical viral genomes with molecular evolutionary analyses.",
-    "highlights": ["Paleovirology", "Measles evolution", "Molecular evolution"]
-  },
-  {
-    "name": "Rega Institute for Medical Research, KU Leuven",
-    "position": "Postdoctoral researcher — Marie Skłodowska-Curie Fellow",
-    "url": "https://www.kuleuven.be/wieiswie/nl/person/00184992",
-    "startDate": "2026",
-    "endDate": "",
-    "summary": "Funded by a Marie Skłodowska-Curie Actions Postdoctoral Fellowship, this project investigates how vaccination shaped the evolution and genetic diversity of the rinderpest virus before its eradication, within Philippe Lemey's Evolutionary and Computational Virology group and in close collaboration with the Helmholtz Institute for One Health.",
-    "highlights": ["Viral evolution", "Phylodynamics", "Vaccination and eradication"]
-  }
+      "highlights": [
+        "Ancient DNA",
+        "Paleovirology",
+        "Metagenomics"
+      ]
+    }
   ],
   "volunteer": [
     {
       "organization": "Projet Pangolin",
       "location": "Lyon, France",
-      "position": "Popular science writer and outreach school volunteer.",
+      "position": "Popular science writer and school outreach volunteer",
       "url": "https://www.projetpangolin.com/",
       "startDate": "2021-10-01",
       "endDate": "2023-10-01",
       "summary": "Projet Pangolin is a science outreach initiative for all ages, focused on promoting biodiversity conservation.",
-      "highlights": ["Outreach", "School, College, High school", "Environment", "Student engagement"]
+      "highlights": [
+        "Outreach",
+        "School, College, High school",
+        "Environment",
+        "Student engagement"
+      ]
     },
     {
       "organization": "Declics",
-      "location": "Rilleux-la-Pape, France",
+      "location": "Rillieux-la-Pape, France",
       "position": "Declics speaker",
       "url": "https://www.cerclefser.org/fr/declics/",
       "startDate": "2022",
       "endDate": "2022",
-      "summary": "The main objective was was answer questions from students about our scientific background and work.",
-      "highlights": ["High school", "Science communication", "Career talks", "Student engagement"]
+      "summary": "The main objective was to answer questions from students about our scientific background and work.",
+      "highlights": [
+        "High school",
+        "Science communication",
+        "Career talks",
+        "Student engagement"
+      ]
     }
   ],
   "education": [
@@ -82,10 +104,14 @@
       "startDate": "2019-10-01",
       "endDate": "2023-03-21",
       "score": null,
-      "courses": ["Global study of viral domestication in parasitoid wasps"],
+      "courses": [
+        "Global study of viral domestication in parasitoid wasps"
+      ],
       "supervisor": "Dr Julien Varaldi",
       "funding": "Doctoral scholarship from the French Ministry of Sciences",
-      "honors": ["Winner of the PhD thesis award in fundamental virology science (Bruxelles - 2024)"],
+      "honors": [
+        "Winner of the PhD thesis award in fundamental virology science (Bruxelles - 2024)"
+      ],
       "department": "COEVOL Multi-Scale Coevolution, LBBE"
     },
     {
@@ -142,23 +168,23 @@
     }
   ],
   "grants": [
-  {
-    "title": "Marie Skłodowska-Curie Actions - Project 101199110 — EvoVax",
-    "date": "2026-2029",
-    "awarder": "EUROPEAN RESEARCH EXECUTIVE AGENCY (REA)",
-    "budget": "200,400 €",
-    "url": "/assets/pdf/101199110_EvoVax_ESR-2-1-1.pdf"
-  },
-  {
-    "title": "Dark project grant",
-    "date": "2025-2026",
-    "awarder": "Centre for Palaeogenetics",
-    "budget": "170,000 SEK"
-  }
- ],
+    {
+      "title": "Marie Skłodowska-Curie Actions - Project 101199110 — EvoVax",
+      "date": "2026-2029",
+      "awarder": "EUROPEAN RESEARCH EXECUTIVE AGENCY (REA)",
+      "budget": "200,400 €",
+      "url": "/assets/pdf/101199110_EvoVax_ESR-2-1-1.pdf"
+    },
+    {
+      "title": "Dark project grant",
+      "date": "2025-2026",
+      "awarder": "Centre for Palaeogenetics",
+      "budget": "170,000 SEK"
+    }
+  ],
   "conferences": [
-      {
-      "institution": "Cost Action Workshop",
+    {
+      "institution": "COST Action Workshop",
       "location": "Krakow, Poland",
       "url": "https://natur.cuni.cz/en/EVIMNETmeeting2026/menu/meetings/krakow-workshop-2026#overview",
       "area": "",
@@ -168,7 +194,7 @@
       "honors": [],
       "courses": "From Evolutionary Signal to Functional Prediction"
     },
-      {
+    {
       "institution": "Talk",
       "location": "Stockholm, Sweden",
       "url": "https://icp2026.palaeogenomics.org/wp-content/uploads/sites/97/2026/06/ICP_Program2.pdf",
@@ -179,7 +205,7 @@
       "honors": [],
       "courses": "Ancient Host-Associated Microbes obtained from Mammoth Remains"
     },
-      {
+    {
       "institution": "Talk",
       "location": "Stockholm, Sweden",
       "url": "https://www.spaam-community.org/events/news/2026/04/01/spaam8/",
@@ -190,8 +216,7 @@
       "honors": [],
       "courses": "Evolution of morbilliviruses: from emergence to eradication"
     },
-
-      {
+    {
       "institution": "Talk",
       "location": "Greifswald, Germany",
       "url": "https://www.wiko-greifswald.de/mediathek/",
@@ -200,12 +225,12 @@
       "date": "2026",
       "score": null,
       "honors": [],
-      "courses": "Host-Microbes evolution - Stories from Wasps, Mammoths, and Measles"
+      "courses": "Host–microbe evolution - Stories from Wasps, Mammoths, and Measles"
     },
-      {
+    {
       "institution": "Poster",
       "location": "Barcelona, Spain",
-      "url": "https://eseb.org/wp-content/uploads/2022/09/ESEB2022-Abstract-book.pdf",
+      "url": "https://eseb.org/wp-content/uploads/2025/09/eseb2025-abstract-book.pdf",
       "area": "",
       "studyType": "European Society for Evolutionary Biology",
       "date": "2025",
@@ -213,7 +238,7 @@
       "honors": [],
       "courses": "Ancient Host-Associated Microbes obtained from Mammoth Remains"
     },
-      {
+    {
       "institution": "Attendee",
       "location": "Villa Aske (Bro) & Stockholm, Sweden",
       "url": "",
@@ -229,7 +254,7 @@
       "location": "Stockholm, Sweden",
       "url": "",
       "area": "",
-      "studyType": "Natural history museum annual metling pot",
+      "studyType": "Natural history museum annual melting pot",
       "date": "2025",
       "score": null,
       "honors": [],
@@ -263,7 +288,7 @@
       "url": "https://jfv-2024.sciencesconf.org/",
       "area": "",
       "studyType": "XXVIes Journées Francophones de Virologie",
-      "date": "2023",
+      "date": "2024",
       "score": null,
       "honors": [],
       "courses": "Global study of viral domestication in parasitoid wasps"
@@ -288,7 +313,7 @@
       "date": "2023",
       "score": null,
       "honors": [],
-      "courses": "Seminaire: Domestication viral chew les insectes parasitoides"
+      "courses": "Séminaire : Domestication virale chez les insectes parasitoïdes"
     },
     {
       "institution": "Talk",
@@ -324,84 +349,84 @@
       "courses": "Endogenization of dsDNA viruses as a widespread source of adaptation in endoparasitoid species"
     }
   ],
-"media": [
-  {
-    "title": "P1 Morgon - alla avsnitt",
-    "date": "2025-09-12",
-    "awarder": "Sveriges Radio",
-    "url": "https://www.sverigesradio.se/avsnitt?programid=1650"
-  },
-  {
-    "title": "Des bactéries vieilles d’un million d’années retrouvées dans des restes de mammouths",
-    "date": "2025-09-09",
-    "awarder": "Sciences et avenir",
-    "url": "https://www.sciencesetavenir.fr/archeo-paleo/paleontologie/des-bacteries-vieilles-d-un-million-d-annees-retrouvees-dans-des-restes-de-mammouths_188081"
-  },
-  {
-    "title": "Des microbes de mammouths révélés par la paléogénomique",
-    "date": "2025-09-08",
-    "awarder": "Le Monde", 
-    "url": "https://www.lemonde.fr/sciences/article/2025/09/08/des-microbes-de-mammouths-reveles-par-la-paleogenomique_6639759_1650684.html",
-    "pdf": "LE_MONDE.pdf"
-  },
-  {
-    "title": "A mammoth toothache: bacterial community discovered in mouth of ancient mammal",
-    "date": "2025-09-06",
-    "awarder": "Scientific American",
-    "url": "https://www.scientificamerican.com/article/scientists-sequence-bacterial-dna-from-germs-in-mammoth-teeth/"
-  },
-  {
-    "title": "Oldest known bacterial DNA found in a mammoth that lived more than a million years ago",
-    "date": "2025-09-02",
-    "awarder": "EL PAÍS",
-    "url": "https://english.elpais.com/science-tech/2025-09-02/oldest-known-bacterial-dna-found-in-a-mammoth-that-lived-more-than-a-million-years-ago.html?outputType=amp"
-  },
-  {
-    "title": "Ancient Bacterial DNA Has Been Recovered From A 1.1-Million-Year-Old Steppe Mammoth",
-    "date": "2025-09-02",
-    "awarder": "IFLScience",
-    "url": "https://example.com/news-coverage"
-  },
-  {
-    "title": "A mammoth toothache: bacterial community discovered in mouth of ancient mammal",
-    "date": "2025-09-02",
-    "awarder": "Nature",
-    "url": "https://www.nature.com/articles/d41586-025-02799-x"
-  },
-  {
-    "title": "Wasps stole genes from viruses",
-    "date": "2025-01-22",
-    "awarder": "The Economist",
-    "url": "https://www.economist.com/science-and-technology/2025/01/22/wasps-stole-genes-from-viruses",
-    "pdf": "WASP_The_Economist.pdf"
-  },
-  {
-    "title": "The wasps that tamed the viruses",
-    "date": "2024-07-08",
-    "awarder": "EL PAÍS",
-    "url": "https://elpais.com/ciencia/2024-07-08/las-avispas-que-domesticaron-los-virus.html"
-  },
-  {
-    "title": "Retracer l’histoire des contes de fées à l’aide de la biologie évolutive !",
-    "date": "2020-06-23",
-    "awarder": "Pop Sciences",
-    "url": "https://popsciences.universite-lyon.fr/ressources/retracer-lhistoire-des-contes-de-fees-a-laide-de-la-biologie-evolutive/"
-  },
-  {
-    "title": "PhD work presentation",
-    "date": "2020-12-17",
-    "awarder": "BarCamp Lyon1",
-    "url": "https://www.youtube.com/watch?v=TQgC46l9z3w"
-  },
-  {
-    "title": "Un virus domestiqué donne un avantage évolutif aux guêpes parasitoïdes",
-    "date": "2020-02-21",
-    "awarder": "CNRS",
-    "url": "https://www.cnrs.fr/fr/presse/un-virus-domestique-donne-un-avantage-evolutif-aux-guepes-parasitoides"
-  }
+  "media": [
+    {
+      "title": "P1 Morgon - alla avsnitt",
+      "date": "2025-09-12",
+      "awarder": "Sveriges Radio",
+      "url": "https://www.sverigesradio.se/avsnitt?programid=1650"
+    },
+    {
+      "title": "Des bactéries vieilles d’un million d’années retrouvées dans des restes de mammouths",
+      "date": "2025-09-09",
+      "awarder": "Sciences et Avenir",
+      "url": "https://www.sciencesetavenir.fr/archeo-paleo/paleontologie/des-bacteries-vieilles-d-un-million-d-annees-retrouvees-dans-des-restes-de-mammouths_188081"
+    },
+    {
+      "title": "Des microbes de mammouths révélés par la paléogénomique",
+      "date": "2025-09-08",
+      "awarder": "Le Monde",
+      "url": "https://www.lemonde.fr/sciences/article/2025/09/08/des-microbes-de-mammouths-reveles-par-la-paleogenomique_6639759_1650684.html",
+      "pdf": "LE_MONDE.pdf"
+    },
+    {
+      "title": "A Mammoth Toothache: Bacterial Community Discovered in Mouth of Ancient Mammoth",
+      "date": "2025-09-06",
+      "awarder": "Scientific American",
+      "url": "https://www.scientificamerican.com/article/scientists-sequence-bacterial-dna-from-germs-in-mammoth-teeth/"
+    },
+    {
+      "title": "Oldest known bacterial DNA found in a mammoth that lived more than a million years ago",
+      "date": "2025-09-02",
+      "awarder": "EL PAÍS",
+      "url": "https://english.elpais.com/science-tech/2025-09-02/oldest-known-bacterial-dna-found-in-a-mammoth-that-lived-more-than-a-million-years-ago.html?outputType=amp"
+    },
+    {
+      "title": "Ancient Bacterial DNA Has Been Recovered From A 1.1-Million-Year-Old Mammoth",
+      "date": "2025-09-02",
+      "awarder": "IFLScience",
+      "url": "https://www.iflscience.com/ancient-bacterial-dna-has-been-recovered-from-a-11-million-year-old-mammoth-80647"
+    },
+    {
+      "title": "A mammoth toothache: bacterial community discovered in mouth of ancient mammal",
+      "date": "2025-09-02",
+      "awarder": "Nature",
+      "url": "https://www.nature.com/articles/d41586-025-02799-x"
+    },
+    {
+      "title": "Wasps stole genes from viruses",
+      "date": "2025-01-22",
+      "awarder": "The Economist",
+      "url": "https://www.economist.com/science-and-technology/2025/01/22/wasps-stole-genes-from-viruses",
+      "pdf": "WASP_The_Economist.pdf"
+    },
+    {
+      "title": "The wasps that tamed the viruses",
+      "date": "2024-07-08",
+      "awarder": "EL PAÍS",
+      "url": "https://elpais.com/ciencia/2024-07-08/las-avispas-que-domesticaron-los-virus.html"
+    },
+    {
+      "title": "PhD work presentation",
+      "date": "2020-12-17",
+      "awarder": "BarCamp Lyon1",
+      "url": "https://www.youtube.com/watch?v=TQgC46l9z3w"
+    },
+    {
+      "title": "Retracer l’histoire des contes de fées à l’aide de la biologie évolutive !",
+      "date": "2020-06-23",
+      "awarder": "Pop Sciences",
+      "url": "https://popsciences.universite-lyon.fr/ressources/retracer-lhistoire-des-contes-de-fees-a-laide-de-la-biologie-evolutive/"
+    },
+    {
+      "title": "Un virus domestiqué donne un avantage évolutif aux guêpes parasitoïdes",
+      "date": "2020-02-21",
+      "awarder": "CNRS",
+      "url": "https://www.cnrs.fr/fr/presse/un-virus-domestique-donne-un-avantage-evolutif-aux-guepes-parasitoides"
+    }
   ],
   "reviewing": [
-     {
+    {
       "title": "Virus Evolution",
       "date": "2026",
       "awarder": "",
@@ -412,14 +437,14 @@
       "date": "2026",
       "awarder": "",
       "url": "https://academic.oup.com/nargab"
-    },   
+    },
     {
-      "title": "CELL",
+      "title": "Cell",
       "date": "2026",
       "awarder": "",
       "url": "https://www.cell.com/"
     },
-      {
+    {
       "title": "GigaScience",
       "date": "2025",
       "awarder": "",
@@ -444,7 +469,7 @@
       "url": "https://academic.oup.com/bioinformatics"
     },
     {
-      "title": "Journal of invertebrate pathology",
+      "title": "Journal of Invertebrate Pathology",
       "date": "2024",
       "awarder": "",
       "url": "https://www.sciencedirect.com/journal/journal-of-invertebrate-pathology"
@@ -471,7 +496,7 @@
       "name": "Hobbies",
       "keywords": [
         "Bouldering",
-        "Boardgames",
+        "Board games",
         "Escape rooms",
         "Running/Trail",
         "Popularizing science",
