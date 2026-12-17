@@ -1,23 +1,15 @@
 ---
-
 layout: post
-
 title: Tales shape our childhood and trace our history
-
 date: 2025-05-12
-
 description: Popular science article
-
 tags: Tales trace our history
-
 categories: pop-science
-
 thumbnail: assets/img/Vignette_tale.png
-
 images:
-compare: true
-slider: true
-------------
+  compare: true
+  slider: true
+---
 
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
