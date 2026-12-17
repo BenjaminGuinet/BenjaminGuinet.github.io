@@ -87,11 +87,11 @@ ninja.data = [{
             window.location.href = "/blog/2025/Pop-science-Mammoth_evolution/";
           
         },
-      },{id: "post-tales-lull-our-childhood-and-trace-our-history",
+      },{id: "post-tales-shape-our-childhood-and-trace-our-history",
         
-          title: "Tales lull our childhood and trace our history",
+          title: "Tales shape our childhood and trace our history",
         
-        description: "Popular scientific paper",
+        description: "Popular science article",
         section: "Posts",
         handler: () => {
           
